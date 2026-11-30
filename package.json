@@ -1,0 +1,30 @@
+{
+  "name": "dotnet-skills",
+  "version": "0.1.0",
+  "description": "Progressively disclosed .NET / C# engineering knowledge base (OKF v0.3) with first-class OMP and Pi integration",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AvogadroSG1/dotnet-skills.git"
+  },
+  "keywords": [
+    "pi-package",
+    "omp-plugin",
+    "dotnet",
+    "csharp",
+    "skills"
+  ],
+  "omp": {
+    "extensions": [
+      "./extensions/dotnet-skills.ts"
+    ]
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/dotnet-skills.ts"
+    ],
+    "skills": [
+      "./SKILL.md"
+    ]
+  }
+}
