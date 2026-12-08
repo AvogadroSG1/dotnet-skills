@@ -1,0 +1,208 @@
+lockfile_version: '4'
+apm_version: 0.39.0
+manifest_targets:
+- claude
+- codex
+dependencies:
+- repo_url: avogadrosg1/sesame-street-reader
+  materialization_repo_url: AvogadroSG1/sesame-street-reader
+  name: sesame-street-reader
+  host: github.com
+  resolved_commit: 8092f35c52862d2455435e913de1d79c1525944b
+  version: 0.1.0
+  package_type: skill_bundle
+  deployed_files:
+  - .agents/skills/cognitive-load-writer
+  - .agents/skills/cognitive-load-writer/LICENSE
+  - .agents/skills/cognitive-load-writer/SKILL.md
+  - .agents/skills/cognitive-load-writer/evals/evals.json
+  - .agents/skills/cognitive-load-writer/references/examples.md
+  - .agents/skills/cognitive-load-writer/references/glossary.md
+  - .agents/skills/cognitive-load-writer/references/metrics-reference.md
+  - .agents/skills/cognitive-load-writer/references/reader-profiles.md
+  deployed_file_hashes:
+    .agents/skills/cognitive-load-writer/LICENSE: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+    .agents/skills/cognitive-load-writer/SKILL.md: sha256:1cbb74e4a4231ea130163ff5f31b2414183ebc1db4131ca7ee5b7198157a35a7
+    .agents/skills/cognitive-load-writer/evals/evals.json: sha256:aab0ba66ca4ad08bfcead17f53b024bba92fb19bffdbe2f4b9232834a7baf538
+    .agents/skills/cognitive-load-writer/references/examples.md: sha256:d2eaded3550674b461177081587ae4a7ee0459bae844f1c3a91344eeae12e058
+    .agents/skills/cognitive-load-writer/references/glossary.md: sha256:e22dc499c2d75148028cbf8ba504c384a617fbae8cdd6227486b773c42d09d8e
+    .agents/skills/cognitive-load-writer/references/metrics-reference.md: sha256:0da1cd6dce239687e18d77dd06b1453f1347ad0691319a8195ca422dbdab87f4
+    .agents/skills/cognitive-load-writer/references/reader-profiles.md: sha256:90049fff412e5ab9c7455c5e77602b6276a9d26729bf6473976a1b56ed92f94f
+  content_hash: sha256:6a5eb2137a89ceb021967ece2d3294aa4c09fedbd418c845ed52b8c92f27de95
+  package_targets:
+  - agent-skills
+  - codex
+  declared_license: MIT
+  carried_licenses:
+  - path: .agents/skills/ask-matt/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/code-review/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/codebase-design/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/diagnosing-bugs/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/domain-modeling/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/grill-me/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/grill-with-docs/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/grilling/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/handoff/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/herdr/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/implement-spec/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/implement/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/improve-codebase-architecture/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/mermaid-base/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/mermaid-diagram-builder/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/mermaid-preview-refinement/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/mermaid-publishing/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/pr/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/prototype/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/research/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/retro/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/setup-matt-pocock-skills/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/tdd/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/teach/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/to-questionnaire/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/to-spec/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/to-tickets/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/triage/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/wait-what/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/wayfinder/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/wizard/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: .agents/skills/writing-for-agents/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+  - path: skills/cognitive-load-writer/LICENSE
+    source: LICENSE
+    hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+deployments:
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:b50b7aa70271de435b03149a4b7215a2910c873b89b46be7bfd005fbf373211b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:1cbb74e4a4231ea130163ff5f31b2414183ebc1db4131ca7ee5b7198157a35a7
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/evals/evals.json
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:aab0ba66ca4ad08bfcead17f53b024bba92fb19bffdbe2f4b9232834a7baf538
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/references/examples.md
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:d2eaded3550674b461177081587ae4a7ee0459bae844f1c3a91344eeae12e058
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/references/glossary.md
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:e22dc499c2d75148028cbf8ba504c384a617fbae8cdd6227486b773c42d09d8e
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/references/metrics-reference.md
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:0da1cd6dce239687e18d77dd06b1453f1347ad0691319a8195ca422dbdab87f4
+- kind: project-relative
+  target: codex
+  value: .agents/skills/cognitive-load-writer/references/reader-profiles.md
+  runtime: null
+  scope: project
+  owners:
+  - avogadrosg1/sesame-street-reader
+  active_owner: avogadrosg1/sesame-street-reader
+  content_hash: sha256:90049fff412e5ab9c7455c5e77602b6276a9d26729bf6473976a1b56ed92f94f
