@@ -6,3 +6,6 @@ targets:
 dependencies:
   apm: []
   mcp: []
+devDependencies:
+  apm:
+    - AvogadroSG1/sesame-street-reader

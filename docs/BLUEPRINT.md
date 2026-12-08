@@ -95,7 +95,7 @@ dotnet-skills/
 │   └── BLUEPRINT.md                    # This architecture blueprint
 ├── hooks/
 │   ├── README.md                       # Claude Code & Codex setup docs
-│   ├── hooks.json                      # Unified APM-discovered hook manifest
+│   ├── hooks.json                      # Unified hook manifest (discovered in an APM dependency install)
 │   ├── dotnet_skills_hook.py           # Stdlib-only Python 3 trigger & Usage Log hook
 │   └── examples/
 │       ├── claude-settings.json        # Manual Claude Code settings.json snippet
@@ -144,7 +144,7 @@ dotnet-skills/
 
 `dotnet-skills` ships two zero-external-dependency integrations sharing identical .NET workspace detection, polyglot fallback rules, bash read-command filters, and JSONL Usage Log schema:
 
-- **Claude Code & OpenAI Codex**: [`hooks/dotnet_skills_hook.py`](../hooks/dotnet_skills_hook.py) + [`hooks/hooks.json`](../hooks/hooks.json) + [`apm.yml`](../apm.yml).
+- **Claude Code & OpenAI Codex**: [`hooks/dotnet_skills_hook.py`](../hooks/dotnet_skills_hook.py) + [`hooks/hooks.json`](../hooks/hooks.json) (discovered in an APM dependency install; see [`hooks/README.md`](../hooks/README.md) for install commands) + [`apm.yml`](../apm.yml).
 - **OMP & Pi**: [`extensions/dotnet-skills.ts`](../extensions/dotnet-skills.ts) + [`package.json`](../package.json).
 
 ### Trigger Markers
